@@ -15,7 +15,7 @@ using UnityEngine.UI;
 
 namespace FuckingAround;
 
-[BepInPlugin("com.ramen.fuckingaround", "Fucking Around", "1.0.1")]
+[BepInPlugin("com.ramen.fuckingaround", "Fucking Around", "1.0.2")]
 [BepInDependency("com.sptushonka.core")]
 [BepInDependency("com.local.bossforce", BepInDependency.DependencyFlags.SoftDependency)]
 public class Plugin : BasePlugin
@@ -116,7 +116,7 @@ public static class Checkbox
     }
 
     /// <summary>
-    /// Boss Force has a line for Black Division that floats above its other boxes. There is room to the right of it.
+    /// Boss Force has a line for Black Division that floats above its other boxes. There is room above it.
     /// </summary>
     private static Transform NextToBossForce(Transform bossForce)
     {
@@ -137,15 +137,15 @@ public static class Checkbox
         }
 
         // Black Division isn't on every map
-        RectTransform left = blackDivision.GetComponent<RectTransform>();
-        float x = left.anchoredPosition.x;
+        RectTransform below = blackDivision.GetComponent<RectTransform>();
+        Vector2 position = below.anchoredPosition;
         if (blackDivision.gameObject.activeSelf)
         {
-            LayoutRebuilder.ForceRebuildLayoutImmediate(left);
-            x += left.rect.width + 20f;
+            LayoutRebuilder.ForceRebuildLayoutImmediate(below);
+            position.y += below.rect.height + 4f;
         }
 
-        mine.GetComponent<RectTransform>().anchoredPosition = new Vector2(x, left.anchoredPosition.y);
+        mine.GetComponent<RectTransform>().anchoredPosition = position;
         return mine;
     }
 

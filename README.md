@@ -23,7 +23,7 @@ XP, health, stats and the ammo you wasted all still count.
 - it unchecks itself after every raid, so you can't forget that it's on.
 - the game tells you when the raid starts if your loot is safe. **if it says it isn't working, believe it.**
 - PMC only. dead scavs are just dead.
-- works with Boss Force, the box goes on the same line as Force Black Division.
+- works with Boss Force, the box goes above Force Black Division.
 
 ## install
 extract into your SPT 5.0 folder, then restart the server and the game. it has a server half and a client half, and you need both.
