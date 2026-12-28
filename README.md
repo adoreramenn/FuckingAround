@@ -5,13 +5,13 @@ adds a checkbox to the map screen that says **"Fucking around?"**. check it, and
 **DISCLAIMER: vibecoded slop.** try it with cheap gear first. if you lose your favorite gun, that's the finding out part.
 
 ## why?
-sometimes you just wanna run at a boss with your good shit and see what happens.
+sometimes you just wanna run at a boss with your good shit and see if you can come out
 
 ## what you keep if you die
 | | |
 |---|---|
 | your gear | yes |
-| stuff you picked up | yes, but it's not found in raid anymore |
+| stuff you picked up | yes, but it's not fir anymore |
 | hotkeys | yes |
 | stuff you dropped | no. insurance still covers it though |
 | quest items | no, the game resets those quests when you die |
